@@ -29,6 +29,7 @@
 - [docs/CORPUS_PLAN.md](./docs/CORPUS_PLAN.md)：原典语料范围、标注方法和后续研究计划。
 - [docs/ANNOTATIONS_V0.2.md](./docs/ANNOTATIONS_V0.2.md)：六篇核心作品的第一轮精读、文本异文记录和能力提取。
 - [docs/PERSONA_ARCHITECTURE.md](./docs/PERSONA_ARCHITECTURE.md)：王勃主体文学人格重建方案、证据纪律、认知模型与验证标准。
+- [docs/WANGBO_CORPUS_BASELINE.md](./docs/WANGBO_CORPUS_BASELINE.md)：王勃原集传承、唐写本残卷、杨炯《王勃集序》及语料建设基线。
 
 ## 当前进度
 
